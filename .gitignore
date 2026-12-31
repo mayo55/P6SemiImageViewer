@@ -3,3 +3,4 @@ bin/
 obj/
 *.user
 *.suo
+/P6SemiImageViewer/font-atlas.png
